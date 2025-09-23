@@ -21,7 +21,9 @@
 .list li{
     margin-bottom: 10px;
 }
-
+.left{
+    margin-right: 3px;
+}
 .info{
     margin-top: 70px;
 }

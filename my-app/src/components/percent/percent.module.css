@@ -7,6 +7,12 @@
 .h1{
     margin-bottom: 20px;
 }
+.bottom{
+    margin-top: 10px;
+}
+.ratingContainer{
+    margin-left: 60px;
+}
 .imgContainer{
     position: relative;
     margin-top: 100px;

@@ -13,7 +13,7 @@ const Percent = () => {
         transition={{ duration: 1 }}
         viewport={{ once: true }}
         >
-            <div>
+            <div className={styles.ratingContainer}>
                 <h1 className={styles.h1}>Find Standard Cleaning With<br/> Personal Touch</h1>
                 <p>
                 Explore the core mission and vision that drives
@@ -21,7 +21,7 @@ const Percent = () => {
                     about cleaning homes;<br/> we're about making a
                     difference in the lives of our clients and our community.
                 </p>
-                <div>
+                <div className={styles.bottom}>
                     <Ratings/>
                 </div>
             </div>

@@ -40,9 +40,9 @@ const Contact = () => {
                 Contact Us
                 </p>
                 <ul className={styles.list}>
-                    <li><span><CiLocationOn /></span>4296 Coplin Avenue, Phoenix, Arizona, 56892</li>
-                    <li><span><MdOutlineEmail /></span>chat@clearmaster.pro</li>
-                    <li><span> <CiPhone /></span>+021 470-202-5506</li>
+                    <li><span className={styles.left}><CiLocationOn /></span>4296 Coplin Avenue, Phoenix, Arizona, 56892</li>
+                    <li><span className={styles.left}><MdOutlineEmail /></span>chat@clearmaster.pro</li>
+                    <li><span className={styles.left}> <CiPhone /></span>+021 470-202-5506</li>
                 </ul> 
             </div>
 
