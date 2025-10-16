@@ -19,7 +19,6 @@ const navItems = [
 
 const Header = () => {
   const handleButtonClick = () => {
-    // Add your button click logic here
     console.log('Button clicked');
   };
 
