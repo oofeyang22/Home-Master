@@ -27,7 +27,7 @@ const Header = () => {
       <motion.div className={styles.container}
         initial={{ opacity: 0, y: -100 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.3 }}
+        transition={{ duration: 0.1 }}
       >
         <Navbar 
           navItems={navItems} 

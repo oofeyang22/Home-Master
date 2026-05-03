@@ -34,14 +34,3 @@ export default function Home() {
     </div>
   );
 }
-/*
-import { IoMdCheckmarkCircleOutline } from "react-icons/io";
-<IoMdCheckmarkCircleOutline />
-import { MdArrowOutward } from "react-icons/md";
-<MdArrowOutward />
-import { PiBroom } from "react-icons/pi";
-<PiBroom />
-import { IoIosArrowBack } from "react-icons/io";
-<IoIosArrowBack />
-import { IoIosArrowForward } from "react-icons/io";
-<IoIosArrowForward />*/
